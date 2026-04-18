@@ -1,0 +1,22 @@
+# Core
+python-dotenv>=1.0.0
+
+# Script Generation (Gemini)
+google-genai>=1.0.0
+
+# Text-to-Speech
+edge-tts>=6.1.0
+
+# Image Generation
+torch>=2.11.0
+diffusers>=0.25.0
+transformers>=4.36.0
+accelerate>=0.25.0
+safetensors>=0.4.0
+
+# YouTube Upload
+google-auth-oauthlib>=1.2.0
+google-api-python-client>=2.100.0
+
+# Image Processing
+Pillow>=10.0.0
